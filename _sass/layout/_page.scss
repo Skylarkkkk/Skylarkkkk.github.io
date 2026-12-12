@@ -399,3 +399,105 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
+
+/* ==========================================================================
+   EDUCATION & EXPERIENCE LOGO LIST
+   ========================================================================== */
+
+.exp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15em;
+  margin: 1em 0 1.5em;
+}
+
+.exp-item {
+  display: flex;
+  align-items: center;
+  gap: 1.1em;
+}
+
+.page__content a.exp-logo-link,
+.archive a.exp-logo-link,
+a.exp-logo-link {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 10px;
+  background: #ffffff;
+  padding: 6px;
+  border: 1px solid var(--global-border-color);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    text-decoration: none;
+
+    img {
+      box-shadow: none;
+    }
+  }
+}
+
+.exp-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.exp-body {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.5;
+}
+
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.25em 1em;
+}
+
+.exp-org {
+  font-weight: 700;
+  font-size: 1.02em;
+  color: var(--global-text-color);
+}
+
+.exp-date {
+  font-size: 0.88em;
+  color: var(--global-text-color-light);
+  white-space: nowrap;
+}
+
+.exp-role {
+  font-size: 0.95em;
+  margin-top: 0.1em;
+}
+
+.exp-detail {
+  font-size: 0.92em;
+  color: var(--global-text-color);
+  margin-top: 0.12em;
+}
+
+@media (max-width: 480px) {
+  .page__content a.exp-logo-link,
+  .archive a.exp-logo-link,
+  a.exp-logo-link {
+    width: 52px;
+    height: 52px;
+    padding: 5px;
+  }
+  .exp-item {
+    gap: 0.85em;
+  }
+}
