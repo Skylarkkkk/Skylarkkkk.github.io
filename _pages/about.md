@@ -17,6 +17,7 @@ You can find my CV here: [Curriculum Vitae](../assets/Curriculum_Vitae.pdf).
 
 ## News
 *   **[2025.10]**: &nbsp; won the **National Scholarship**.
+*   **[2025.9]**: &nbsp; Won the **Grand Prize** in the **9th National LiDAR Conference** (Point Cloud Data Intelligent Interpretation Competition).
 *   **[2025.7]**: &nbsp; Won the **National First Prize** in the **CRAIC 2025**.
 *   **[2025.7]**: &nbsp; Won the **National First Prize** in the **2025 Intellifent Unmanned Systems Application Challenge**.
 
@@ -78,6 +79,7 @@ You can find my CV here: [Curriculum Vitae](../assets/Curriculum_Vitae.pdf).
 </div>
 
 ## Selected Awards
+*   **2025**: &nbsp; Grand Prize, 9th National LiDAR Conference (Point Cloud Data Intelligent Interpretation Competition)
 *   **2025**: &nbsp; National First Prize, CRAIC 2025
 *   **2025**: &nbsp; National First Prize, Intellifent Unmanned Systems Application Challenge
 *   **2024**: &nbsp; First-Class Outstanding Student Scholarship, Sun Yat-sen University
